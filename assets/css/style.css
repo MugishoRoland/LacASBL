@@ -1,0 +1,131 @@
+:root {
+    --lac-primary: #1F4E79;   /* bleu institutionnel, repris des tableaux du rapport */
+    --lac-secondary: #2E7D32; /* vert, symbole agricole / AGR */
+    --lac-accent: #F2A900;    /* jaune, alerte / mise en valeur */
+    --lac-bg: #F5F7FA;
+}
+
+body {
+    background-color: var(--lac-bg);
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.app-navbar {
+    background-color: var(--lac-primary);
+}
+
+.app-logo-nav {
+    height: 38px;
+    width: 38px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+.app-content {
+    min-height: calc(100vh - 180px);
+}
+
+.app-footer {
+    background-color: #fff;
+    border-top: 1px solid #e3e6ea;
+}
+
+/* ---------------------------------------------------------------
+   Page d'accueil : emplacement dédié au logo de l'organisation
+   --------------------------------------------------------------- */
+.hero-section {
+    background: linear-gradient(135deg, var(--lac-primary) 0%, #14324d 100%);
+    color: #fff;
+    padding: 4rem 0 3rem;
+}
+
+.hero-logo-slot {
+    width: 160px;
+    height: 160px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    overflow: hidden;
+}
+
+.hero-logo-slot img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+.hero-logo-slot .placeholder-icon {
+    font-size: 3rem;
+    color: var(--lac-primary);
+    opacity: 0.35;
+}
+
+.partner-logo-slot {
+    width: 90px;
+    height: 90px;
+    background: #fff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+.partner-logo-slot img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Cartes du tableau de bord */
+.stat-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    transition: transform .15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-card .stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.bg-lac-primary { background-color: var(--lac-primary); }
+.bg-lac-secondary { background-color: var(--lac-secondary); }
+.bg-lac-accent { background-color: var(--lac-accent); }
+
+.table-responsive-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    padding: 1.25rem;
+}
+
+#carteCentres, #carteDashboard {
+    width: 100%;
+    height: 480px;
+    border-radius: 12px;
+}
+
+.login-card {
+    max-width: 420px;
+    margin: 4rem auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
